@@ -24,7 +24,7 @@ export async function GET(request: NextRequest) {
     const name = (resume?.resumeData?.header?.name || 'User').slice(0, 100);
     const role = (resume?.resumeData?.header?.shortAbout || '').slice(0, 200);
     const location = (resume?.resumeData?.header?.location || '').slice(0, 100);
-    const website = `www.self.so/${username}`.slice(0, 200);
+    const website = `www.portfolio-builder/${username}`.slice(0, 200);
     const profileImageUrl = clerkUser?.imageUrl;
 
     let fontData: ArrayBuffer;
@@ -65,8 +65,8 @@ export async function GET(request: NextRequest) {
           >
             <div style={{ display: 'flex', alignItems: 'center' }}>
               <img
-                src="https://self.so/logo.svg"
-                alt="Self.so Logo"
+                src="https://portfolio-builder/logo.svg"
+                alt="portfolio-builder Logo"
                 style={{ width: '144px', height: '46px' }}
               />
             </div>
@@ -110,7 +110,7 @@ export async function GET(request: NextRequest) {
               }}
             >
               <img
-                src={profileImageUrl || 'https://self.so/placeholder.svg'}
+                src={profileImageUrl || 'https://portfolio-builder/placeholder.svg'}
                 alt="Profile"
                 style={{ width: '360px', height: '360px', borderRadius: '16px', objectFit: 'cover' }}
               />

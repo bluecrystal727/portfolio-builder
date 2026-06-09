@@ -27,7 +27,7 @@ export function Footer() {
           <a
             target="_blank"
             rel="noopener noreferrer"
-            href="https://github.com/Nutlope/self.so"
+            href="https://github.com/bluecrystal727/portfolio-builder"
             className="size-6 flex items-center justify-center border-design-gray border rounded-md"
           >
             <img src="/footer/github.svg" className="size-4" />
@@ -36,7 +36,7 @@ export function Footer() {
           <a
             target="_blank"
             rel="noopener noreferrer"
-            href="https://x.com/nutlope"
+            href="https://x.com/bluecrystal727"
             className="size-6 flex items-center justify-center border-design-gray border rounded-md"
           >
             <img src="/footer/x.svg" className="size-4" />

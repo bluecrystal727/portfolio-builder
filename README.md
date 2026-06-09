@@ -1,58 +1,76 @@
-<a href="https://www.self.so">
-  <img alt="Self" src="./public/og.png">
-  <h1 align="center">Self</h1>
+<a href="https://www.portfolio-builder">
+  <img alt="portfolio-builder Banner" src="./public/og.png" width="100%">
 </a>
 
+<h1 align="center">portfolio-builder</h1>
 <p align="center">
-  An open source personal site builder. Powered by Together.ai.
+  Open-source personal site builder. Turn your LinkedIn or PDF resume into a dynamic website. Powered by Together.ai.
 </p>
 
-## Tech stack
+---
 
-- Together.ai for the LLM
-- Vercel's AI SDK as the LLM framework
-- Clerk for authentication
-- Next.js app router
-- Helicone for observability
-- S3 for object storage (PDFs)
-- Upstash redis for my DB
-- Vercel for hosting
+## 🛠 Tech Stack
 
-## How it works
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,vercel,aws,redis,clerk" alt="Tech Icons"/>
+</p>
 
-1. Create an account on the site with Clerk
-2. Upload a PDF which gets uploaded to S3 and does a safety check with Llama Guard
-3. Send the PDF as context to Qwen3 Coder Next to extract out relevant information with structured outputs (JSON mode)
-4. Get all the information & put it on a dynamic route for the user to be able to view & publish their site
+- **AI / LLM:** Together.ai, Vercel AI SDK  
+- **Frontend:** Next.js App Router  
+- **Authentication:** Clerk  
+- **Database:** Upstash Redis  
+- **Storage:** AWS S3 (PDFs)  
+- **Observability:** Helicone  
+- **Hosting:** Vercel
 
-## Cloning & running
+---
 
-1. Fork or clone the repo
-2. Create an account at [Together AI](https://togetherai.link/?utm_source=selfso&utm_medium=referral&utm_campaign=example-app) for the LLM
-3. Create an account at [Upstash](https://upstash.com/) for the Redis DB
-4. Create an account at [AWS](https://aws.amazon.com/) for the S3 bucket
-5. Create a `.env` (use the `.example.env` for reference) and replace the API keys
-6. Run `pnpm install` and `pnpm run dev` to install dependencies and run locally
+## ⚡ How it Works
 
+1. Create an account via **Clerk**.  
+2. Upload a PDF or LinkedIn export — files are stored in **S3** with a safety check via **Llama Guard**.  
+3. PDF is sent to **Qwen3 Coder Next** for structured data extraction (JSON).  
+4. A dynamic route is generated for your personal website, ready to view or publish.
 
-### Running Tests Locally
+---
+
+## 🚀 Features Added
+
+- Converts PDF resumes or LinkedIn profiles into personal websites  
+- Fully dynamic routing for generated sites  
+- Secure authentication & user management via **Clerk**  
+- Cloud storage with S3 + safety checks  
+- Observability with **Helicone**  
+- Simple, production-ready deployment with Vercel  
+
+---
+
+## 🚀 Getting Started
 
 ```bash
-# Run all tests
-pnpm test:run
+# Clone repository
+git clone https://github.com/bluecrystal727/portfolio-builder.git
+cd portfolio-builder
 
-# Run tests with UI
-pnpm test:ui
+# Install dependencies
+pnpm install
 
-# Run tests in watch mode
-pnpm test
+# Run locally
+pnpm run dev
 ```
 
-## Future tasks
+---
 
-- [ ] add error logging to make sure to fix any bugs
-- [ ] add ability to get to the "preview" page if you have a site already
-- [ ] ability to edit links in the site
-- [ ] ability to edit any section in the site
-- [ ] add themes that you can toggle on (start with ghibli)
-- [ ] Delete previously uploaded resume when we upload a new one
+## 🎯 Future Tasks
+
+- Add comprehensive error logging
+- Enable preview page for existing sites 
+- Allow editing links and sections
+- Add toggleable themes (start with Ghibli)
+- Delete previously uploaded resumes when uploading a new one
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/bluecrystal727/portfolio-builder
+- Email: bluecrystal727@outlook.com
